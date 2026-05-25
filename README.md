@@ -1,5 +1,14 @@
 # Advanced Machine Learning: Activities & Predictive Maintenance Project
 
+🛡️ **ML Showcase Repository**
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue?logo=python&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?logo=scikit-learn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-%231E8CBE.svg?logo=xgboost&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?logo=numpy&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+
 Welcome to the **Advanced Machine Learning** showcase repository. This repository features a collection of advanced ML coursework activities alongside a comprehensive capstone project focused on **Predictive Maintenance** (Predictive Machine Failure Analysis).
 
 ---
@@ -74,6 +83,11 @@ The core showcase of this repository is a comprehensive pipeline designed for ma
    - Independent classifiers target specific failure modes: Tool Wear Failure (**TWF**), Heat Dissipation Failure (**HDF**), Power Failure (**PWF**), Overstrain Failure (**OSF**), and Random Failures (**RNF**).
    - Validates physical rules of sub-failures (e.g., verifying HDF rules against temperature-speed thresholds).
 
+### 🧠 Demonstration of ML & Mathematical Concepts:
+*   **Linear Algebra Proof (Dot Product Prediction)**: Includes a validation demonstrating that predictions made via manual dot products of the scaling coefficients ($\mathbf{w} \cdot \mathbf{x} + b$) match Scikit-Learn’s `model.predict()` output exactly (to $10^{-10}$ precision).
+*   **PCA Eigendecomposition Validation**: Manually computes eigenvalues and covariance matrices to match Sklearn's output, proving mathematical understanding of principal component projection.
+*   **Bias-Variance Tradeoff Analysis**: Explores model complexity boundaries by plotting Decision Tree train vs. validation F1-scores across varying depths (pre-pruning) and cost-complexity alpha values (post-pruning).
+*   **Regularization Shrinkage Paths**: Plots the shrinkage behavior of weights across L1 (Lasso) and L2 (Ridge) coefficients.
 
 ---
 
