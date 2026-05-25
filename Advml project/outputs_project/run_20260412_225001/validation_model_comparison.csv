@@ -1,0 +1,6 @@
+Model,F1,AUC-ROC,Precision,Recall
+Stacking,0.6222,0.8309,0.7179,0.549
+Random Forest,0.6154,0.818,0.7,0.549
+XGBoost,0.6105,0.8112,0.6591,0.5686
+Decision Tree,0.4681,0.8035,0.3667,0.6471
+SVM Linear,0.2305,0.8299,0.137,0.7255

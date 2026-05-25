@@ -1,0 +1,15 @@
+FINAL SAVED SUMMARY
+==================================================
+Regression model: ElasticNet
+Regression test RMSE: 63.889
+Regression test R2: -0.0010
+
+Classification model: Stacking
+Classification test F1: 0.7586
+Classification test AUC-ROC: 0.9401
+Classification test Precision: 0.9167
+Classification test Recall: 0.6471
+
+Best validation model: Stacking
+Best validation F1: 0.6222
+Best validation AUC-ROC: 0.8308
